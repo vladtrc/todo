@@ -32,3 +32,14 @@
 ## Layout
 - `flex` - flexbox layout
 - `flex-row` - horizontal arrangement
+- `flex-col` - vertical arrangement
+- `items-center` - center items vertically (in flex)
+- `justify-center` - center items horizontally (in flex)
+
+## Mouse clickable
+- `cursor-pointer` - shows hand cursor on hover
+- `active:scale-95` - slight scale down when clicked
+- `transition` - smooth transitions for hover effects
+
+## Form Elements
+- `form-checkbox` - base checkbox styling
